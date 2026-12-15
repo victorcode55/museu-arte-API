@@ -1,0 +1,455 @@
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f6f3ed;
+    color: #29271f;
+}
+
+/* Menu */
+.topo {
+    background-color: #24241f;
+    padding: 22px 0;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fffaf0;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+.links {
+    display: flex;
+    gap: 35px;
+}
+
+.links a {
+    color: #d7d1c6;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.links a:hover,
+.links a.ativo {
+    color: #cba66d;
+}
+
+/* Banner da página inicial */
+.banner {
+    min-height: 610px;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(18, 20, 16, 0.92),
+            rgba(18, 20, 16, 0.55),
+            rgba(18, 20, 16, 0.25)
+        ),
+        url("imagens/image.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-conteudo {
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.subtitulo {
+    color: #cba66d;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.banner h1 {
+    font-family: Georgia, serif;
+    font-size: 64px;
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.banner p {
+    font-size: 19px;
+    line-height: 1.6;
+    max-width: 500px;
+    margin-bottom: 25px;
+}
+
+/* Botões */
+.botao-banner {
+    display: inline-block;
+    background-color: #a77b43;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botao-banner:hover {
+    background-color: #805b2e;
+    color: white;
+}
+
+.botao-secundario {
+    display: inline-block;
+    color: #76512e;
+    border: 1px solid #a77b43;
+    padding: 12px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.botao-secundario:hover {
+    background-color: #a77b43;
+    color: white;
+}
+
+/* Apresentação */
+.apresentacao {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.apresentacao h2,
+.titulo-secao h2,
+.sobre-conteudo h2,
+.chamada h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.apresentacao p,
+.sobre-conteudo p {
+    color: #70695f;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.imagem-apresentacao {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+/* Chamada da página inicial */
+.chamada {
+    background-color: #ebe5d9;
+    padding: 75px 15px;
+}
+
+.chamada p {
+    color: #756c60;
+    margin-bottom: 25px;
+}
+
+/* Título das páginas */
+.pagina-topo {
+    background-color: #30271e;
+    color: white;
+    padding: 75px 0;
+}
+
+.pagina-topo h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.pagina-topo p {
+    color: #d6cbb9;
+    font-size: 17px;
+}
+
+/* Explorar */
+.explorar {
+    background-color: #ebe5d9;
+    padding: 75px 0;
+}
+
+.titulo-secao {
+    margin-bottom: 40px;
+}
+
+.titulo-secao p {
+    color: #756c60;
+}
+
+.form-pesquisa {
+    max-width: 750px;
+    margin: 0 auto 65px;
+}
+
+.form-control {
+    padding: 15px;
+    border: 1px solid #d2c6b2;
+    background-color: #fffdf8;
+}
+
+.form-control:focus {
+    border-color: #a77b43;
+    box-shadow: 0 0 0 2px #a77b4325;
+}
+
+.btn-pesquisar {
+    background-color: #76512e;
+    color: white;
+    padding: 12px 25px;
+}
+
+.btn-pesquisar:hover {
+    background-color: #4e3520;
+    color: white;
+}
+
+.resultados h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+#quantidade {
+    color: #786b59;
+}
+
+/* Cartões das obras */
+.cartao {
+    height: 100%;
+    background-color: #fffdf8;
+    border: 1px solid #e0d7c8;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.cartao:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
+}
+
+.cartao img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.cartao-conteudo {
+    padding: 22px;
+}
+
+.cartao h4 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.cartao p {
+    font-size: 14px;
+    color: #756b5e;
+}
+
+.sem-imagem {
+    height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ded4c2;
+    color: #76664f;
+}
+
+.btn-detalhes {
+    background-color: #a77b43;
+    color: white;
+    margin-top: 10px;
+}
+
+.btn-detalhes:hover {
+    background-color: #79552f;
+    color: white;
+}
+
+/* Detalhes da obra */
+.detalhes {
+    background-color: #fffdf8;
+    padding: 30px;
+    margin-top: 50px;
+    border: 1px solid #d8c8ad;
+}
+
+.detalhes h3,
+.detalhes h4 {
+    font-family: Georgia, serif;
+}
+
+.btn-fechar {
+    background-color: #29271f;
+    color: white;
+}
+
+.btn-fechar:hover {
+    background-color: #51483c;
+    color: white;
+}
+
+.imagem-detalhe {
+    display: block;
+    max-width: 100%;
+    max-height: 480px;
+    margin: 0 auto 25px;
+    object-fit: contain;
+}
+
+.detalhes p {
+    color: #70695f;
+    line-height: 1.8;
+}
+
+/* Página sobre */
+.sobre-conteudo {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.bloco-sobre {
+    border-top: 1px solid #d8cbb8;
+    margin-top: 65px;
+    padding-top: 40px;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #24241f;
+    color: #eee6d8;
+    padding: 45px 0 25px;
+    text-align: center;
+}
+
+.rodape h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+.rodape p {
+    color: #c4bcae;
+    margin-top: 12px;
+}
+
+.rodape a {
+    color: #cba66d;
+    text-decoration: none;
+}
+
+.rodape a:hover {
+    text-decoration: underline;
+}
+
+.linha {
+    height: 1px;
+    background-color: #514b40;
+    margin: 25px 0;
+}
+
+.rodape span {
+    color: #a9a195;
+    font-size: 13px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+
+    .menu {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .links {
+        gap: 25px;
+    }
+
+    .banner {
+        min-height: 520px;
+    }
+
+    .banner h1 {
+        font-size: 43px;
+    }
+
+    .banner p {
+        font-size: 16px;
+    }
+
+    .apresentacao,
+    .sobre-conteudo {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .apresentacao h2,
+    .titulo-secao h2,
+    .sobre-conteudo h2,
+    .chamada h2 {
+        font-size: 30px;
+    }
+
+    .imagem-apresentacao {
+        height: 260px;
+    }
+
+    .explorar {
+        padding: 55px 0;
+    }
+
+    .form-pesquisa .input-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .form-pesquisa .btn-pesquisar {
+        width: 100%;
+    }
+
+    .detalhes {
+        padding: 20px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .links {
+        gap: 18px;
+    }
+
+    .links a {
+        font-size: 14px;
+    }
+
+    .banner h1 {
+        font-size: 36px;
+    }
+
+}
