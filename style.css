@@ -374,6 +374,11 @@ body {
     font-size: 13px;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+
 /* Responsividade */
 @media (max-width: 768px) {
 
